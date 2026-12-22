@@ -1,0 +1,852 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* hidden class */
+.hidden {
+  display: none;
+}
+
+/* Container needed to position the button. Adjust the width as needed */
+.splashScreen {
+  position: relative;
+  width: 100vw;
+}
+
+/* Make the image responsive */
+.splashScreen img {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Style the button and place it in the middle of the container/image */
+.btnPlay {
+  position: absolute;
+  top: 92%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: black;
+  color: white;
+  font-size: 40px;
+  font-family: Poppins;
+  font-weight: 700;
+  padding: 12px 150px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 100px;
+  opacity: 0.85;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnPlay:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.wager {
+  position: relative;
+  width: 100vw;
+}
+.wager img {
+  width: 100vw;
+  height: 100vh;
+  filter: blur(3px);
+}
+
+.wager_text {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: black;
+  color: white;
+  font-size: 30px;
+  font-family: Boogaloo;
+  padding: 24px 24px;
+  border: 2px white solid;
+  cursor: pointer;
+  border-radius: 100px;
+  opacity: 0.8;
+}
+
+.wager_amount {
+  position: absolute;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: black;
+  color: white;
+  font-size: 30px;
+  font-family: Boogaloo;
+  padding: 12px 12px;
+  border: 2px white solid;
+  cursor: pointer;
+  border-radius: 100px;
+  opacity: 0.8;
+  text-align: center;
+}
+.wager_amount:focus {
+  outline: 5px solid white;
+}
+
+.table {
+  position: relative;
+  width: 100vw;
+}
+
+.table img {
+  width: 100vw;
+  height: 100vh;
+}
+
+.btnHit {
+  position: absolute;
+  top: 92%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnHit:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnDeal {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 80px;
+  font-family: Poppins;
+  padding: 30px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 20px;
+  opacity: 1;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnStand {
+  position: absolute;
+  top: 92%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnStand:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnDouble {
+  position: absolute;
+  top: 92%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnDouble:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnInsurance {
+  position: absolute;
+  top: 92%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnInsurance:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.insuranceBet {
+  position: absolute;
+  top: 82%;
+  left: 82%;
+  width: 221px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 1px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+  text-align: center;
+}
+
+.insuranceBet:focus {
+  border: 4px solid white;
+}
+
+.insuranceBetAmount {
+  position: absolute;
+  top: 60%;
+  left: 10%;
+  width: 221px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+  text-align: center;
+}
+
+.playerScore {
+  position: absolute;
+  top: 65%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.6;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.playerScore:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.dealerScore {
+  position: absolute;
+  top: 25%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.6;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.dealerScore:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnPlayAgain {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(0, 0, 3);
+  color: white;
+  font-size: 50px;
+  font-family: Poppins;
+  padding: 10px 25px 10px 40px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 1;
+  z-index: 100;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnPlayAgain:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.cardsInDeck {
+  position: absolute;
+  top: 10%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 30px;
+  font-family: Roboto;
+  padding: 40px 10px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.cardsInDeck:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.seeCards img {
+  position: absolute;
+  top: 55%;
+  left: 40%;
+  height: auto;
+  width: 150px;
+  /* transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%); */
+  /* background-color: rgb(40, 46, 143); */
+  /* color: white; */
+  font-size: 30px;
+  font-family: Roboto;
+  padding: 0px;
+  border: 1px black solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 1;
+  z-index: 10;
+  /* transform: rotate(-25deg); */
+  /* transition-timing-function: ease-in-out;
+  transition: 2s; */
+}
+
+.dealersCards img {
+  position: absolute;
+  top: 12%;
+  left: 40%;
+  height: auto;
+  width: 150px;
+  /* transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%); */
+  /* background-color: rgb(40, 46, 143); */
+  /* color: white; */
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  font-size: 30px;
+  font-family: Roboto;
+  padding: 0px;
+  border: 1px black solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 1;
+  z-index: 10;
+  /* box-shadow: 0 35px 68px 0 rgba(43, 38, 73, 0.42), inset 0 -8px 16px 0 #010220; */
+  /* transition-timing-function: ease-in-out;
+  transition: 2s; */
+}
+
+.wallet {
+  position: absolute;
+  top: 50%;
+  left: 6%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 35px;
+  font-family: Roboto;
+  padding: 15px 15px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.wallet:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.bet {
+  position: absolute;
+  top: 50%;
+  left: 16%;
+  width: 80px;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 35px;
+  font-family: Roboto;
+  padding: 15px 15px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.bet:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.trueCount {
+  position: absolute;
+  top: 45%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 35px;
+  font-family: Roboto;
+  padding: 15px 15px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.trueCount:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.runningCount {
+  position: absolute;
+  top: 55%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 35px;
+  font-family: Roboto;
+  padding: 15px 15px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 10px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.runningCount:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.proMode {
+  position: absolute;
+  top: 27%;
+  left: 88%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.proMode:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplit {
+  position: absolute;
+  top: 92%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplit:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.userHand1 img {
+  position: absolute;
+  top: 60%;
+  left: 30%;
+  height: auto;
+  width: 150px;
+  /* transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%); */
+  /* background-color: rgb(40, 46, 143); */
+  /* color: white; */
+  font-size: 30px;
+  font-family: Roboto;
+  padding: 0px;
+  border: 1px black solid;
+  /* cursor: pointer; */
+  border-radius: 10px;
+  opacity: 1;
+  z-index: 10;
+  /* transform: rotate(-25deg); */
+  /* transition-timing-function: ease-in-out;
+  transition: 2s; */
+}
+
+.userHandSplit img {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  height: auto;
+  width: 150px;
+  /* transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%); */
+  /* background-color: rgb(40, 46, 143); */
+  /* color: white; */
+  font-size: 30px;
+  font-family: Roboto;
+  padding: 0px;
+  border: 1px black solid;
+  /* cursor: pointer; */
+  border-radius: 10px;
+  opacity: 1;
+  z-index: 10;
+  /* transform: rotate(-25deg); */
+  /* transition-timing-function: ease-in-out;
+  transition: 2s; */
+}
+
+.btnSplitHit1 {
+  position: absolute;
+  top: 92%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitHit1:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplitDouble1 {
+  position: absolute;
+  top: 92%;
+  left: 66%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitDouble1:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplitStand1 {
+  position: absolute;
+  top: 92%;
+  left: 72%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitStand1:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplitHit2 {
+  position: absolute;
+  top: 92%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitHit2:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplitDouble2 {
+  position: absolute;
+  top: 92%;
+  left: 36%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitDouble2:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.btnSplitStand2 {
+  position: absolute;
+  top: 92%;
+  left: 42%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 20px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.8;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.btnSplitStand2:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.playerSplitScore {
+  position: absolute;
+  top: 70%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(40, 46, 143);
+  color: white;
+  font-size: 40px;
+  font-family: Roboto;
+  padding: 12px 20px;
+  border: 0px white solid;
+  cursor: pointer;
+  border-radius: 200px;
+  opacity: 0.6;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.playerScore:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.splitp1HandMsg {
+  position: absolute;
+  top: 60%;
+  left: 30%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(0, 0, 3);
+  color: white;
+  font-size: 50px;
+  font-family: Poppins;
+  padding: 10px 25px 10px 40px;
+  border: 0px white solid;
+  /* cursor: pointer; */
+  border-radius: 200px;
+  opacity: 1;
+  z-index: 100;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.splitp1HandMsg:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+.splitp1SplitHandMsg {
+  position: absolute;
+  top: 60%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  background-color: rgb(0, 0, 3);
+  color: white;
+  font-size: 50px;
+  font-family: Poppins;
+  padding: 10px 25px 10px 40px;
+  border: 0px white solid;
+  /* cursor: pointer; */
+  border-radius: 200px;
+  opacity: 1;
+  z-index: 100;
+  box-shadow: 0 35px 68px 0 rgba(46, 15, 218, 0.42), inset 0 -8px 16px 0 #474aee;
+}
+
+.splitp1SplitHandMsg:hover {
+  opacity: 1;
+  border: 0px rgba(46, 15, 218, 0.42) solid;
+  color: white;
+}
+
+@media only screen and (max-width: 1100px) {
+  .btnPlayAgain {
+    font-size: 45px;
+  }
+  .wallet {
+    font-size: 20px;
+    transition-timing-function: ease-in-out;
+    transition: 2s;
+  }
+  .bet {
+    font-size: 20px;
+    transition-timing-function: ease-in-out;
+    transition: 2s;
+  }
+  .insuranceBetAmount {
+    font-size: 20px;
+    width: 196px;
+    transition-timing-function: ease-in-out;
+    transition: 2s;
+  }
+  .seeCards img {
+    width: 130px;
+  }
+  .dealersCards img {
+    width: 130px;
+  }
+  .userHand1 img {
+    width: 130px;
+  }
+  .userHandSplit img {
+    width: 130px;
+  }
+}

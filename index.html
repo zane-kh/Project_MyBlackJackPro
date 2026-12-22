@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My BlackJack Pro</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Boogaloo&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css"
+      integrity="sha512-YWzhKL2whUzgiheMoBFwW8CKV4qpHQAEuvilg9FAn5VJUDwKZZxkJNuGM4XkWuk94WCrrwslk8yWNGmY1EduTA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="splashScreen">
+      <img src="./Loading Images/loading screen.png" />
+      <button class="btnPlay">Play</button>
+    </div>
+    <div class="wager"></div>
+    <div class="table">
+      <img
+        class="blackjacktable hidden"
+        src="./Table/TABLE-GAMES-Blackjack-Pro-3-box.jpg"
+      />
+      <button class="btnDeal hidden">Deal</button>
+      <button class="btnHit hidden" title="Hit">
+        <i class="fa-regular fa-hand-point-up"></i>
+      </button>
+      <button class="btnStand hidden" title="Stand">
+        <i class="fa-regular fa-hand"></i>
+      </button>
+      <button class="btnDouble hidden" title="Double">
+        <i class="fa-regular fa-hand-lizard"></i>
+      </button>
+      <button class="btnInsurance hidden" title="Insurance">
+        <i class="fa-solid fa-briefcase-medical"></i>
+      </button>
+      <input class="insuranceBet hidden" type="text" placeholder="$" />
+      <button class="btnPlayAgain hidden">⟳</button>
+      <button class="proMode hidden" title="Count Cards">
+        <i class="fa-regular fa-eye"></i>
+      </button>
+      <div class="playerScore" title="Player Count">21</div>
+      <div class="playerSplitScore hidden" title="Player Count">21</div>
+      <div class="dealerScore" title="Dealer Count">21</div>
+      <div class="cardsInDeck" title="Cards in Deck">?</div>
+      <div class="wallet" title="Wallet">$W</div>
+      <input class="bet" title="Bet" placeholder="$" />
+      <div class="runningCount" title="Running Count">0</div>
+      <div class="trueCount" title="True Count">0</div>
+      <div class="insuranceBetAmount hidden" title="Insurance Bet">$</div>
+      <div class="seeCards"></div>
+      <div class="dealersCards"></div>
+      <button class="btnSplit hidden">
+        <i class="fa-regular fa-hand-peace"></i>
+      </button>
+      <div class="userHand1"></div>
+      <div class="userHandSplit"></div>
+      <button class="btnSplitHit1 hidden" title="Hit">
+        <i class="fa-regular fa-hand-point-up"></i>
+      </button>
+      <button class="btnSplitDouble1 hidden" title="Double">
+        <i class="fa-regular fa-hand-lizard"></i>
+      </button>
+      <button class="btnSplitStand1 hidden" title="Stand">
+        <i class="fa-regular fa-hand"></i>
+      </button>
+      <button class="btnSplitHit2 hidden" title="Hit">
+        <i class="fa-regular fa-hand-point-up"></i>
+      </button>
+      <button class="btnSplitDouble2 hidden" title="Double">
+        <i class="fa-regular fa-hand-lizard"></i>
+      </button>
+      <button class="btnSplitStand2 hidden" title="Stand">
+        <i class="fa-regular fa-hand"></i>
+      </button>
+      <button class="splitp1HandMsg hidden"></button>
+      <button class="splitp1SplitHandMsg hidden"></button>
+    </div>
+    <script defer src="app2.js"></script>
+  </body>
+</html>
